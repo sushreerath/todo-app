@@ -1,0 +1,9 @@
+# Ignore backend env
+.env
+
+# Ignore frontend env
+/client/.env
+
+# Node modules
+node_modules/
+client/node_modules/
